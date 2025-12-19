@@ -1,0 +1,17 @@
+.EmotionItem {
+  background-color: white;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  padding: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+.EmotionItem .emotion_img {
+  width: 50%;
+  margin-bottom: 10px;
+}
+
+.EmotionItem_on {
+  background-color: #fedc6b;
+  color: white;
+}

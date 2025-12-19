@@ -1,0 +1,45 @@
+.Viewer > section {
+  width: 100%;
+  margin-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.Viewer > section > h4 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.Viewer .emotion_img_wrapper {
+  width: 250px;
+  height: 250px;
+  border-radius: 5px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  background-color: #fedc6b;
+}
+.emotion_img_wrapper img {
+  width: 50%;
+}
+.Viewer .content_wrapper {
+  width: 100%;
+  background-color: rgb(236, 236, 236);
+  border-radius: 5px;
+
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.Viewer .content_wrapper > p {
+  padding: 20px;
+  text-align: left;
+  line-height: 2;
+}
