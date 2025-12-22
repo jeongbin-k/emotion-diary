@@ -70,14 +70,6 @@ function App() {
     setIsLoding(false);
   }, []);
 
-  // localStorage.setItem("test", "Hello");
-  // localStorage.setItem("person", JSON.stringify({ name: "JB" }));
-
-  // console.log(localStorage.getItem("test"));
-  // console.log(JSON.parse(localStorage.getItem("person")));
-
-  // localStorage.removeItem("test");
-
   // 새로운 일기 추가
   const onCreate = (createdDate, emotionId, content) => {
     dispatch({

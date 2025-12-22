@@ -4,6 +4,7 @@ import Button from "./Button";
 import { useState, useEffect } from "react";
 import { emotionList } from "../util/constants";
 import { getStringedDate } from "../util/get-stringed-date";
+import { useNavigate } from "react-router-dom";
 
 const Editor = ({ initData, onSubmit }) => {
   // 하나의 스테이트에 여러 개의 값을 저장하고 그리고 또 관리하는 방법은 state를 객체로 만듦
@@ -38,6 +39,8 @@ const Editor = ({ initData, onSubmit }) => {
   const onSubmitButtonClick = () => {
     onSubmit(input);
   };
+
+  const nav = useNavigate();
 
   return (
     <div className="Editor">
@@ -80,7 +83,12 @@ const Editor = ({ initData, onSubmit }) => {
         ></textarea>
       </section>
       <section className="button_section">
-        <Button text={"취소하기"} />
+        <Button
+          onClick={() => {
+            nav(-1);
+          }}
+          text={"취소하기"}
+        />
         <Button
           onClick={onSubmitButtonClick}
           text={"작성 완료"}
